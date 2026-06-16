@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hola, soy Estefanía Marzano 👋
 
-<!--
-**EstefaniaMarzano/EstefaniaMarzano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Tecnicatura Superior en Desarrollo de Software
 
-Here are some ideas to get you started:
+📊 Formación en Data Analytics, IA y Cloud
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
+💻 Tecnologías
+- Python
+- SQL
+- PHP
+- JavaScript
+- Power BI
+- Excel Avanzado
+- HTML5
+- CSS3
+
+🧪 Testing y QA
+- Jira
+- Testing Funcional
+- Debugging
+
+📈 Intereses profesionales
+- Data Analyst Junior
+- Analista Funcional Junior
+- QA Tester
+- Desarrolladora Junior
+
+🌎 Idiomas
+- Inglés B2
+
+🔗 LinkedIn
+https://www.linkedin.com/in/estefania-marzano/## Hi there 👋
+
+
 - ⚡ Fun fact: ...
 -->
